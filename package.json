@@ -1,0 +1,17 @@
+{
+  "name": "serverless-listing-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "synth": "cdk synth"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.164.1",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.164.1",
+    "typescript": "^5.6.3"
+  }
+}
